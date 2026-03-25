@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.ScrollPane?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.progresstracker.controller.DashboardController" fitToWidth="true">
+    <VBox fx:id="dashboardVBox" style="-fx-background-color: #1e1e2e;"/>
+</ScrollPane>
